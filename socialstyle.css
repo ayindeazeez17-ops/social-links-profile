@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: hsl(0, 0%, 8%);
+}
+
+.container {
+  max-width: 450px;
+  min-height: 100vh;
+  text-align: center;
+  background-color: hsl(0, 0%, 15%);
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.img {
+  border-radius: 50%;
+}
+
+#name {
+  color: hsl(0, 0%, 100%);
+  margin-top: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.location {
+  color: hsl(75, 94%, 57%);
+  margin: 10px 0 20px 0;
+}
+.description {
+  color: hsl(0, 0%, 80%);
+}
+
+p.socials-list-item {
+  background-color: hsl(0, 0%, 20%);
+  border-radius: 10px;
+  color: hsl(0, 0%, 100%);
+  margin: 10px;
+  padding: 10px;
+}
